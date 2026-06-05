@@ -1,0 +1,21 @@
+{
+  "name": "chat-client",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@vitejs/plugin-vue": "^6.0.7",
+    "typescript": "~5.9.3",
+    "vite": "^6.0.0",
+    "vue-tsc": "^2.2.12"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.8.3",
+    "vue": "^3.5.35"
+  }
+}
